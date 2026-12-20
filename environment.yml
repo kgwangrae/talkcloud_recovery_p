@@ -1,0 +1,13 @@
+name: talkcloud_recovery_py314
+channels:
+  - conda-forge
+  - nodefaults
+dependencies:
+  - python=3.14
+  - tk
+  - requests>=2.34.2,<3
+  - pillow>=13,<14
+  - pip
+  # The wheel includes the platform driver collected by PyInstaller.
+  - pip:
+      - playwright==1.65.3
